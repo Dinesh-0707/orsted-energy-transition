@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.968353pt" height="155.664pt" viewBox="0 0 504.968353 155.664" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T21:49:54.542299</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 155.664 
+L 504.968353 155.664 
+L 504.968353 0 
+L 0 0 
+L 0 155.664 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 184.107969 149.904 
+L 496.351255 149.904 
+L 496.351255 5.76 
+L 184.107969 5.76 
+L 184.107969 149.904 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 184.107969 28.906585 
+L 395.987342 28.906585 
+L 395.987342 12.312 
+L 184.107969 12.312 
+z
+" clip-path="url(#pc38d2fb7d6)" style="fill: #b45309"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 184.107969 57.517939 
+L 382.047909 57.517939 
+L 382.047909 40.923354 
+L 184.107969 40.923354 
+z
+" clip-path="url(#pc38d2fb7d6)" style="fill: #b45309"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 184.107969 86.129293 
+L 354.169045 86.129293 
+L 354.169045 69.534707 
+L 184.107969 69.534707 
+z
+" clip-path="url(#pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 184.107969 114.740646 
+L 329.078066 114.740646 
+L 329.078066 98.146061 
+L 184.107969 98.146061 
+z
+" clip-path="url(#pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 184.107969 143.352 
+L 315.138634 143.352 
+L 315.138634 126.757415 
+L 184.107969 126.757415 
+z
+" clip-path="url(#pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="25.345152" transform="rotate(-0 180.607969 25.345152)">Operate and return</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="53.952824" transform="rotate(-0 180.607969 53.952824)">Selective build and partner</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="82.564178" transform="rotate(-0 180.607969 82.564178)">US onshore and storage</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="111.175531" transform="rotate(-0 180.607969 111.175531)">Auction-led regrowth</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="139.786885" transform="rotate(-0 180.607969 139.786885)">Integrated-utility diversification</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="398.775228" y="23.97355" transform="rotate(-0 398.775228 23.97355)">3.80   first in 68%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="384.835796" y="52.584904" transform="rotate(-0 384.835796 52.584904)">3.55   first in 26%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="356.956931" y="81.196258" transform="rotate(-0 356.956931 81.196258)">3.05   first in 4%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="331.865953" y="109.807612" transform="rotate(-0 331.865953 109.807612)">2.60   first in 2%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="317.92652" y="138.418965" transform="rotate(-0 317.92652 138.418965)">2.35   first in 0%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc38d2fb7d6">
+   <rect x="184.107969" y="5.76" width="312.243287" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>

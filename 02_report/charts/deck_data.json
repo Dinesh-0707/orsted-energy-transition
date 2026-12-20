@@ -1,0 +1,739 @@
+{
+ "F": {
+  "F01": 20.24,
+  "F02": 16.97,
+  "F03": 2.58,
+  "F04": 6.536,
+  "F05": 25.065,
+  "F06": 28,
+  "F07": 32,
+  "F08": 0.032,
+  "F09": 0.074,
+  "F10": 0.11,
+  "F11": 0.13,
+  "F12": 37.742,
+  "F13": 83.154,
+  "F14": 0.373,
+  "F15": 0.139,
+  "F16": 19.041,
+  "F17": 51.109,
+  "F18": 186.763,
+  "F19": 176.766,
+  "F20": 149.263,
+  "F21": 29.196,
+  "F22": 8.778,
+  "F23": 15.658,
+  "F24": 3.373,
+  "F25": 0.802,
+  "F26": 26.775,
+  "F27": 15.563,
+  "F28": 3.633,
+  "F29": 5.979,
+  "F30": 125,
+  "F31": 39.6,
+  "F32": 5.2,
+  "F33": 60,
+  "F34": 145,
+  "F35": 54.976,
+  "F36": 28.527,
+  "F37": 25,
+  "F38": 150,
+  "F39": 300,
+  "F40": 11.8,
+  "F41": 18.3,
+  "F42": 2.155,
+  "F43": 0.5,
+  "F44": 0.35,
+  "F45": 0.15,
+  "F46": 77.352,
+  "F47": 23.46,
+  "F48": 15,
+  "F49": 22.448,
+  "F50": 20.228,
+  "F51": 18.579,
+  "F52": 8.7,
+  "F53": 91.2,
+  "F54": 8.245,
+  "F55": 6.9,
+  "F56": 67.6,
+  "F57": 72.7,
+  "F58": 2.0,
+  "F59": 39,
+  "F60": 117,
+  "F61": 103,
+  "F62": 2100,
+  "F63": 2500,
+  "F64": 3100,
+  "F65": 170,
+  "F66": 0.48,
+  "F67": 141.6,
+  "F68": 0.073,
+  "F69": 0.089,
+  "F70": 0.106,
+  "F71": 35,
+  "F72": 2,
+  "F73": 5,
+  "F74": 0.085,
+  "F75": 13,
+  "F76": 0.235,
+  "F77": 33,
+  "F78": 0.8,
+  "F79": 0.8,
+  "F80": 0.301,
+  "F81": 0.54,
+  "F82": 0.62,
+  "F83": 10.087,
+  "F84": 2000,
+  "F85": 6,
+  "F86": 6,
+  "F87": 0.9,
+  "F88": 10,
+  "F89": 38,
+  "F90": 105,
+  "F91": 45,
+  "F93": 24.585,
+  "F94": 17.027,
+  "F92": 1.6
+ },
+ "m": {
+  "ebitda_growth": 0.19269298762522102,
+  "impair_total": 51.95,
+  "impair_vs_rights": 0.8658333333333333,
+  "us_share": 0.21203343274631484,
+  "off_ce": 0.7971875216971005,
+  "on_ce": 0.15593071882160045,
+  "off_ebitda": 0.789492260374124,
+  "adj_ebit": 13.450572999999999,
+  "roce_ex_auc": 0.1288214821022387,
+  "roce_gross": 0.0636853697973755,
+  "bp_share": 0.8333333333333334,
+  "rwe_own_per_gw": 0.4,
+  "ebitda_ltm": 24.097,
+  "ffo_conv": 0.7901813503755654,
+  "on_yield": 0.15403936612321323,
+  "prog_remaining": 61.497,
+  "irr": {
+   "Base: AR7 price, official medium costs": 0.06530166426655126,
+   "Construction cost low (£2,100/kW)": 0.08134078339537887,
+   "Construction cost high (£3,100/kW)": 0.04674349800722,
+   "Output +3 points (51% load factor)": 0.07492344528246708,
+   "Output −3 points (45%)": 0.055056334574122734,
+   "Operating cost −20%": 0.07712670126151233,
+   "One-year delay after spending": 0.05976216441469184,
+   "15-year contract instead of 20": 0.05764932906015974,
+   "Same price, not inflation-indexed (2% inflation)": 0.02880713288753911,
+   "Later market price £45/MWh": 0.06066409008977869,
+   "Later market price £75/MWh": 0.06930599348942923,
+   "Strike price +£10/MWh": 0.0804572409077341,
+   "Stress: +15% cost, one-year delay, −3 points": 0.03996592904932916,
+   "Strong developer: low cost, +3 points output": 0.09165110415190003
+  },
+  "irr_base": 0.06530166426655126,
+  "strike_low": 96.22201297605409,
+  "strike_mid": 107.04575313364211,
+  "strike_high": 119.15545157019596,
+  "desnz_check": 0.09083778305584367,
+  "ebitda_gw": 2.1066216192,
+  "capex_gw": 23.229,
+  "gA": [
+   32,
+   36.0,
+   35.0,
+   34.0,
+   33.0,
+   32.0,
+   31.0
+  ],
+  "gB": [
+   32.0,
+   36.0,
+   35.0,
+   34.0,
+   33.0,
+   33.5799662144,
+   34.1599324288
+  ],
+  "gC": [
+   32.0,
+   37.11615746449285,
+   37.23231492898571,
+   37.34847239347856,
+   36.96462985797141,
+   38.16075353686427,
+   38.740719751264265
+  ],
+  "fund": {
+   "debt27": 67.80475,
+   "ffo27": 25.28580321201809,
+   "ratio": 0.3729208235708869,
+   "head": 16.48126070672697,
+   "ret": 46.969041789434364,
+   "total": 63.450302496161335,
+   "gw100": 2.7315124411796177,
+   "gw50": 5.463024882359235,
+   "gw25": 10.92604976471847
+  },
+  "fund_low": {
+   "debt27": 71.37493749999999,
+   "ffo27": 21.492932730215376,
+   "ratio": 0.30112716708459997,
+   "head": 0.26817160071793467,
+   "ret": 34.5236855210192,
+   "total": 34.79185712173714,
+   "gw100": 1.497776792876884,
+   "gw50": 2.995553585753768,
+   "gw25": 5.991107171507536
+  }
+ },
+ "sc": {
+  "O1": 2.6,
+  "O2": 3.55,
+  "O3": 3.05,
+  "O4": 3.8,
+  "O5": 2.35
+ },
+ "mc": {
+  "O1": 0.0199,
+  "O2": 0.2618,
+  "O3": 0.0426,
+  "O4": 0.6757,
+  "O5": 0.0
+ },
+ "options": [
+  [
+   "O1",
+   "Auction-led regrowth",
+   [
+    1,
+    5,
+    2,
+    2,
+    1,
+    5,
+    3
+   ]
+  ],
+  [
+   "O2",
+   "Selective build and partner",
+   [
+    1,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+   ]
+  ],
+  [
+   "O3",
+   "US onshore and storage",
+   [
+    4,
+    3,
+    3,
+    2,
+    3,
+    3,
+    4
+   ]
+  ],
+  [
+   "O4",
+   "Operate and return",
+   [
+    3,
+    1,
+    4,
+    5,
+    5,
+    4,
+    5
+   ]
+  ],
+  [
+   "O5",
+   "Integrated-utility diversification",
+   [
+    3,
+    4,
+    2,
+    3,
+    1,
+    1,
+    1
+   ]
+  ]
+ ],
+ "criteria": [
+  "Earnings in 2028-30",
+  "Growth after 2030",
+  "Return above cost of capital",
+  "Risk containment",
+  "Fits the credit floor",
+  "Uses Ørsted's advantage",
+  "Practical to deliver"
+ ],
+ "weights": [
+  15,
+  15,
+  20,
+  20,
+  10,
+  10,
+  10
+ ],
+ "years": [
+  2027,
+  2028,
+  2029,
+  2030,
+  2031,
+  2032,
+  2033
+ ],
+ "cases": [
+  [
+   "Strong developer: low cost, +3 points output",
+   0.09165110415190003
+  ],
+  [
+   "Construction cost low (£2,100/kW)",
+   0.08134078339537887
+  ],
+  [
+   "Output +3 points (51% load factor)",
+   0.07492344528246708
+  ],
+  [
+   "Base: AR7 price, official medium costs",
+   0.06530166426655126
+  ],
+  [
+   "One-year delay after spending",
+   0.05976216441469184
+  ],
+  [
+   "Construction cost high (£3,100/kW)",
+   0.04674349800722
+  ],
+  [
+   "Stress: +15% cost, one-year delay, −3 points",
+   0.03996592904932916
+  ],
+  [
+   "Same price, not inflation-indexed (2% inflation)",
+   0.02880713288753911
+  ]
+ ],
+ "markets": [
+  [
+   "UK",
+   5,
+   3,
+   3,
+   5,
+   4,
+   "Bid selectively",
+   "Indexed 20-year CfD; Hornsea 4 ready for AR9, which may slip",
+   "High"
+  ],
+  [
+   "Poland",
+   5,
+   4,
+   3,
+   4,
+   4,
+   "Build next",
+   "Baltica 3 (1,045 MW) awarded and next to Baltica 2; indexed CfD model",
+   "Medium"
+  ],
+  [
+   "Germany",
+   3,
+   4,
+   3,
+   4,
+   3,
+   "Wait for CfD",
+   "Draft law tries an unsubsidised round first, then CfD",
+   "Medium"
+  ],
+  [
+   "Denmark",
+   4,
+   2,
+   4,
+   4,
+   2,
+   "Wait",
+   "Lost 2026 round; next site due 2028",
+   "High"
+  ],
+  [
+   "Netherlands",
+   4,
+   3,
+   3,
+   3,
+   2,
+   "Partner only",
+   "2 GW tender with CfDs planned; small local fleet",
+   "Low"
+  ],
+  [
+   "Taiwan",
+   2,
+   3,
+   2,
+   4,
+   4,
+   "Partner only",
+   "Bid in Round 3.3, result pending; fixed-price contracts",
+   "Medium"
+  ],
+  [
+   "US onshore",
+   3,
+   4,
+   3,
+   4,
+   4,
+   "Grow with a cap",
+   "6 GW safe-harboured; data-centre demand; sale reportedly dropped",
+   "Medium"
+  ],
+  [
+   "US offshore",
+   2,
+   1,
+   1,
+   3,
+   1,
+   "Finish, start nothing",
+   "Complete Sunrise Wind only",
+   "High"
+  ]
+ ],
+ "gates": [
+  [
+   "Revenue",
+   "Two-sided CfD of 15+ years, inflation-indexed. If nominal: rates and costs locked at FID"
+  ],
+  [
+   "Return",
+   "At least 150bp over cost of capital after a stress of +100bp rates, +15% cost and a one-year delay"
+  ],
+  [
+   "Partner",
+   "Partner for 50% signed before FID, at a price that does not depend on later sale"
+  ],
+  [
+   "Exposure",
+   "No project above 10% of capital employed; no country above 15% in unfinished assets [S]"
+  ],
+  [
+   "Supply",
+   "A second turbine bid, or a fixed price with delay damages"
+  ]
+ ],
+ "roadmap": [
+  [
+   "R1",
+   "Finish",
+   "Complete Sunrise, Baltica 2, Hornsea 3",
+   0,
+   2,
+   "O4"
+  ],
+  [
+   "R2",
+   "Finish",
+   "Close Taiwan stake sale; publish plan to 2032",
+   0,
+   1,
+   "O4"
+  ],
+  [
+   "R3",
+   "Operate",
+   "Availability and cost programme",
+   0,
+   5,
+   "O4"
+  ],
+  [
+   "R4",
+   "Operate",
+   "Life-extension cases for older UK and Danish sites",
+   1,
+   6,
+   "O4"
+  ],
+  [
+   "R5",
+   "Bridge",
+   "US onshore and storage, capped and part-partnered",
+   0,
+   7,
+   "O3"
+  ],
+  [
+   "R6",
+   "Select",
+   "Bid gates live; AR9, Germany, Netherlands bids",
+   0,
+   4,
+   "O2"
+  ],
+  [
+   "R7",
+   "Select",
+   "Baltica 3 decision with partner",
+   1,
+   3,
+   "O2"
+  ],
+  [
+   "R8",
+   "Build",
+   "First new offshore build under the gates",
+   4,
+   9,
+   "O2"
+  ],
+  [
+   "R9",
+   "Return",
+   "Progressive dividend; surplus test each February",
+   0,
+   9,
+   "O4"
+  ]
+ ],
+ "periods": [
+  "H1 27",
+  "H2 27",
+  "H1 28",
+  "H2 28",
+  "H1 29",
+  "H2 29",
+  "H1 30",
+  "H2 30",
+  "H1 31",
+  "H2 31"
+ ],
+ "risks": [
+  [
+   "X1",
+   "Auctions slip or are redesigned",
+   4,
+   4,
+   "AR9 date; German law",
+   "Bridge earnings; no hiring ahead of awards",
+   "Strategy"
+  ],
+  [
+   "X2",
+   "Rates rise again",
+   3,
+   5,
+   "US and UK 10-year yields",
+   "Indexed contracts; swaps before FID",
+   "CFO"
+  ],
+  [
+   "X3",
+   "Sunrise Wind cost, delay or tax-credit loss",
+   3,
+   4,
+   "Bonus-credit ruling; tariffs by April 2027",
+   "Finish; monetise credits early",
+   "EPC"
+  ],
+  [
+   "X4",
+   "Partners do not come at a fair price",
+   3,
+   4,
+   "Few bidders; discounts",
+   "Do not take FID; smaller share",
+   "CFO"
+  ],
+  [
+   "X5",
+   "Discipline slips after one win or loss",
+   3,
+   4,
+   "Gate waivers",
+   "Board-only waivers, published",
+   "Board"
+  ],
+  [
+   "X6",
+   "One-supplier turbine fault",
+   2,
+   5,
+   "Repeat of Taiwan incidents",
+   "Warranty cover; second source",
+   "EPC"
+  ],
+  [
+   "X7",
+   "US onshore policy change",
+   3,
+   3,
+   "Tax and permit rules",
+   "Annual cap; partner half",
+   "Onshore head"
+  ],
+  [
+   "X8",
+   "Too little growth: value shrinks",
+   3,
+   4,
+   "No FID by 2029",
+   "Surplus test: return cash",
+   "Board"
+  ]
+ ],
+ "kpis": [
+  [
+   "K1",
+   "Adjusted ROCE",
+   "EBIT excl. impairments / average capital employed",
+   "7.4% (Sep 2026)",
+   "≥11% in 2027; >13% 2028-30 (company targets)",
+   "CFO",
+   "Quarterly"
+  ],
+  [
+   "K2",
+   "Credit ratio",
+   "FFO / adjusted net debt",
+   "37.3% (Sep 2026)",
+   "Never below 30%; plan at 35%",
+   "CFO",
+   "Quarterly"
+  ],
+  [
+   "K3",
+   "Stressed spread at FID",
+   "Spread over WACC after gate stress",
+   "Not published",
+   "≥150bp on every FID",
+   "Investment committee",
+   "Each FID"
+  ],
+  [
+   "K4",
+   "Partnered before FID",
+   "Share of new offshore GW with signed partner",
+   "Hornsea 3: half sold after FID",
+   "100%",
+   "Strategy",
+   "Each FID"
+  ],
+  [
+   "K5",
+   "Unfinished assets, largest country",
+   "Assets under construction in one country / capital employed",
+   "13% (Sunrise Wind, proxy)",
+   "≤15% by end 2028",
+   "CRO",
+   "Quarterly"
+  ],
+  [
+   "K6",
+   "Inflation-indexed revenue",
+   "Share of next five years' revenue",
+   "50%",
+   "≥55%",
+   "Revenue",
+   "Annual"
+  ],
+  [
+   "K7",
+   "Offshore availability",
+   "Time turbines are able to run",
+   "90% (9M 2026)",
+   "≥94% on mature sites",
+   "Generation",
+   "Monthly"
+  ],
+  [
+   "K8",
+   "On-time, on-budget",
+   "Projects within approved time and cost",
+   "All (company statement)",
+   "100%",
+   "EPC",
+   "Monthly"
+  ],
+  [
+   "K9",
+   "EBITDA bridge",
+   "2028-30 EBITDA from onshore and efficiency",
+   "None reported",
+   "DKK 3bn a year by 2030",
+   "CFO",
+   "Quarterly"
+  ],
+  [
+   "K10",
+   "Safety",
+   "Recordable injuries per million hours",
+   "3.1 (H1 2026)",
+   "≤2.3",
+   "COO",
+   "Monthly"
+  ]
+ ],
+ "peers": {
+  "Ørsted": [
+   2,
+   4,
+   5,
+   4,
+   2
+  ],
+  "RWE": [
+   4,
+   3,
+   4,
+   5,
+   4
+  ],
+  "SSE": [
+   5,
+   5,
+   3,
+   3,
+   4
+  ],
+  "Iberdrola": [
+   5,
+   4,
+   3,
+   4,
+   4
+  ]
+ },
+ "dims": [
+  "Diversified earnings",
+  "Protected revenue",
+  "Offshore wind skill",
+  "Funding flexibility",
+  "Visible growth"
+ ],
+ "wins": {
+  "Base": "O4",
+  "Growth first": "O2",
+  "Near-term earnings": "O4",
+  "Return first": "O4",
+  "Risk first": "O4",
+  "Equal": "O4"
+ }
+}

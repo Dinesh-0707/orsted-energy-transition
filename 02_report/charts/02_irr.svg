@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.221416pt" height="242.08983pt" viewBox="0 0 504.221416 242.08983" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T21:49:54.023938</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 242.08983 
+L 504.221416 242.08983 
+L 504.221416 0 
+L 0 0 
+L 0 242.08983 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 171.233906 236.32983 
+L 498.461416 236.32983 
+L 498.461416 14.56983 
+L 171.233906 14.56983 
+L 171.233906 236.32983 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 388.393981 236.32983 
+L 486.562234 236.32983 
+L 486.562234 14.56983 
+L 388.393981 14.56983 
+z
+" clip-path="url(#pac11394c94)" style="fill: #ffc900; opacity: 0.22"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 171.233906 58.190753 
+L 443.877203 58.190753 
+L 443.877203 44.056599 
+L 171.233906 44.056599 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 171.233906 82.559984 
+L 413.206106 82.559984 
+L 413.206106 68.42583 
+L 171.233906 68.42583 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 171.233906 106.929215 
+L 394.115837 106.929215 
+L 394.115837 92.795061 
+L 171.233906 92.795061 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 171.233906 131.298446 
+L 365.493006 131.298446 
+L 365.493006 117.164292 
+L 171.233906 117.164292 
+z
+" clip-path="url(#pac11394c94)" style="fill: #b45309"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 171.233906 155.667676 
+L 349.014127 155.667676 
+L 349.014127 141.533523 
+L 171.233906 141.533523 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 171.233906 180.036907 
+L 310.286256 180.036907 
+L 310.286256 165.902753 
+L 171.233906 165.902753 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 171.233906 204.406138 
+L 290.124374 204.406138 
+L 290.124374 190.271984 
+L 171.233906 190.271984 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 171.233906 228.775369 
+L 256.929237 228.775369 
+L 256.929237 214.641215 
+L 171.233906 214.641215 
+z
+" clip-path="url(#pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="55.855854" transform="rotate(-0 167.733906 55.855854)">Low cost and more wind</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="80.225085" transform="rotate(-0 167.733906 80.225085)">Low construction cost</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="104.594316" transform="rotate(-0 167.733906 104.594316)">More wind (51% output)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="128.963546" transform="rotate(-0 167.733906 128.963546)">Base: AR7 price</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="153.336459" transform="rotate(-0 167.733906 153.336459)">One-year delay</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="177.702008" transform="rotate(-0 167.733906 177.702008)">High construction cost</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="202.071239" transform="rotate(-0 167.733906 202.071239)">Cost +15%, delay, less wind</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="226.44047" transform="rotate(-0 167.733906 226.44047)">Price not indexed</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="447.446957" y="54.487934" transform="rotate(-0 447.446957 54.487934)">9.2%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="416.775861" y="78.857165" transform="rotate(-0 416.775861 78.857165)">8.1%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="397.685592" y="103.226396" transform="rotate(-0 397.685592 103.226396)">7.5%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="369.062761" y="127.595627" transform="rotate(-0 369.062761 127.595627)">6.5%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="352.583881" y="151.964857" transform="rotate(-0 352.583881 151.964857)">6.0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="313.856011" y="176.334088" transform="rotate(-0 313.856011 176.334088)">4.7%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="293.694129" y="200.703319" transform="rotate(-0 293.694129 200.703319)">4.0%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="260.498991" y="225.07255" transform="rotate(-0 260.498991 225.07255)">2.9%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(397.858576 16.206084)">Official hurdle</text>
+    <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(406.398967 30.35501)">7.3–10.6%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pac11394c94">
+   <rect x="171.233906" y="14.56983" width="327.22751" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

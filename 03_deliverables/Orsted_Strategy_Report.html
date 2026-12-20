@@ -1,0 +1,1904 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ørsted: Energy Transition and Corporate Strategy</title><style>/* Text sizes match the executive deck: title 28, sub-heading 16, body 14, tables 13, caption 11, footer 10. Arial only. */
+/* Report typesetting for headless Chrome (A4). Palette follows the portfolio:
+   ink #08090b, paper white, accent #ffc900 on dark, #b45309 (deep amber) on white. */
+@page {
+  size: A4;
+  margin: 16mm 14mm 17mm 14mm;
+  @bottom-left { content: "Ørsted: Energy Transition and Corporate Strategy"; font: 10pt Arial, sans-serif; color: #8a8a8a; }
+  @bottom-right { content: counter(page); font: 10pt Arial, sans-serif; color: #8a8a8a; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 14pt; line-height: 1.45; color: #191919; }
+body { margin: 0; }
+
+/* cover */
+.cover { height: 297mm; background: #08090b; color: #f5f3ef; padding: 46mm 15mm 20mm; display: flex; flex-direction: column; page-break-after: always; }
+.cover .kicker { font: 700 11pt Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #ffc900; }
+.cover h1 { font: 700 44pt/1.1 Arial, sans-serif; margin: 10mm 0 5mm; max-width: 180mm; letter-spacing: -.01em; }
+.cover .sub { font-size: 20pt; color: #c9c6bf; margin: 0; max-width: 180mm; }
+.cover .meta { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 12mm; font-size: 13pt; color: #e8e5de; }
+.cover .meta span { display: block; font: 700 11pt Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8f8b83; margin-bottom: 1mm; }
+
+/* contents */
+.toc { page-break-after: always; }
+.toc ol { padding-left: 0; list-style: none; counter-reset: t; columns: 1; }
+.toc li { padding: 2.2mm 0; border-bottom: 1px solid #ececec; font-size: 14pt; }
+
+/* headings */
+h2 { font: 700 28pt/1.15 Arial, sans-serif; margin: 11mm 0 5mm; page-break-after: avoid; letter-spacing: -.005em; }
+h2.newpage { page-break-before: always; margin-top: 0; }
+h2.nonum { page-break-before: auto; }
+main > h2:first-child { page-break-before: auto; margin-top: 0; }
+p:has(+ ul), p:has(+ ol), p:has(+ .tw) { page-break-after: avoid; }
+h3 { font: 700 16pt/1.3 Arial, sans-serif; margin: 6mm 0 2mm; color: #08090b; page-break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.2mm; }
+strong { font-weight: 700; }
+blockquote { margin: 4mm 0; padding: 4mm 5mm; background: #fdf6e3; border-radius: 3px; font-size: 14pt; page-break-inside: avoid; }
+blockquote p { margin: 0; }
+code { font: 13pt Arial, sans-serif; background: #f3f3f3; padding: 0 1mm; border-radius: 2px; }
+a { color: #92400e; text-decoration: none; }
+em { color: #555; }
+
+/* evidence tags */
+.tag { display: inline-block; font: 700 10pt/1 Arial, sans-serif; color: #6b5d48; background: #f1ece2; border-radius: 2px; padding: .8mm .9mm .6mm; vertical-align: .5pt; letter-spacing: .02em; }
+
+/* tables */
+.tw { margin: 2mm 0 4mm; }
+table { width: 100%; border-collapse: collapse; font-size: 13pt; line-height: 1.3; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: #08090b; border-bottom: 1.2px solid #08090b; padding: 1.6mm 1.5mm 1.4mm; vertical-align: bottom; }
+td { border-bottom: 1px solid #e7e7e7; padding: 1.5mm 1.5mm; vertical-align: top; }
+td:first-child, th:first-child { padding-left: 0; }
+
+/* figures */
+figure.chart { margin: 3mm 0 5mm; page-break-inside: avoid; }
+figure.chart svg { max-width: 100%; height: auto; display: block; }
+figcaption { font-size: 11pt; color: #666; margin-top: 1.5mm; }
+figcaption b { color: #191919; }
+
+/* on screen (the web version), show the report as a centred column of pages */
+@media screen {
+  html { background: #e9e8e4; }
+  body { max-width: 210mm; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.08); }
+  .cover { height: auto; min-height: 260mm; }
+  .toc, main { padding: 16mm 14mm; }
+  .toc { padding-bottom: 0; }
+  h2.newpage { margin-top: 14mm; }
+}
+.refs { font-size: 11pt; line-height: 1.35; } .refs li { margin-bottom: .6mm; }
+.cover h1 { font-size: 40pt; }
+h2 { margin: 9mm 0 4mm; }
+.toc { page-break-after: auto; }
+@media screen and (max-width: 700px) { html { font-size: 12pt; } .cover { padding: 24mm 8mm 12mm; min-height: 0; } .cover h1 { font-size: 28pt; } .toc, main { padding: 8mm 6mm; } .tw, figure.chart { overflow-x: auto; } .tw table { min-width: 560px; } }
+.tw { page-break-inside: avoid; } .refs ol { padding-left: 9mm; } td:empty { min-width: 4mm; } figure.chart + .tw { margin-top: 4mm; }
+</style></head><body>
+<section class="cover"><h1>Ørsted: Energy Transition and Corporate Strategy</h1><p class="sub">Strengthening Competitive Position in the Global Renewable Energy Market</p><div class="meta"><div><span>Prepared by</span>Dinesh Navaneethan</div></div></section>
+<section class="toc"><h2 class="nonum">Contents</h2><ol><li>Executive summary</li><li>1. Situation and problem</li><li>2. Industry and market outlook</li><li>3. Competitor benchmarking</li><li>4. Portfolio and geography</li><li>5. Investment and financial analysis</li><li>6. Strategic options</li><li>7. Recommendation and implementation</li><li>Limitations and sources</li></ol></section>
+<main><h2 class="nonum">About this report</h2>
+<p>This is an independent portfolio project built from public information. It was not commissioned by Ørsted and has no connection to the company. <strong>Nothing here implies that Ørsted has adopted any of these recommendations.</strong> It is not investment advice.</p>
+<p>Every claim carries a label: <span class="tag">F</span> company fact, <span class="tag">X</span> independent evidence, <span class="tag">A</span> my analysis, <span class="tag">R</span> my recommendation, <span class="tag">S</span> an illustrative scenario, which is not a forecast. DKK 7.5 is about €1. The evidence workbook lists every source and calculation.</p>
+<h2 class="newpage">Executive summary</h2>
+<p><strong>Ørsted should run its fleet harder first, build selectively second, and stop treating auction volume as the plan.</strong></p>
+<p>Ørsted has solved its balance-sheet crisis. Net debt fell from DKK 83.2bn to DKK 37.7bn in a year, and cash flow now covers 37% of adjusted net debt against a 30% floor <span class="tag">F</span>. The question is what to do with that strength.</p>
+<p><strong>Three facts shape the answer.</strong></p>
+<ol>
+<li><strong>Growth runs out.</strong> The building programme ends around the turn of 2027/28. Management says growth then slows and depends on auctions <span class="tag">F</span>. A site won in 2027 is unlikely to earn before about 2032 <span class="tag">A</span>.</li>
+<li><strong>Auctions pay thinly.</strong> At the UK's latest price, a wind farm with the government's average costs returns 6.5% a year. The government's own minimum for this technology is 7.3% to 10.6% <span class="tag">S</span>.</li>
+<li><strong>Interest rates can erase the margin.</strong> US discount rates rose about 1.25 points in nine months <span class="tag">F</span>. Ørsted's target margin over its cost of capital starts at 1.5 points <span class="tag">F</span>.</li>
+</ol>
+<p><strong>I expected "selective building" to be the best option. It came second.</strong> Operating the fleet well and returning spare cash scored 3.80, against 3.55 for selective building. But operating alone offers almost no growth after 2030, so the recommendation joins the two <span class="tag">R</span>:</p>
+<ul>
+<li><strong>Operate first.</strong> Finish the three remaining projects, raise availability and extend asset lives.</li>
+<li><strong>Bridge with US onshore</strong>, under a yearly cap.</li>
+<li><strong>Build only through five gates:</strong> indexed revenue, a stress-tested return, a partner signed before commitment, exposure limits and a second supplier or fixed price.</li>
+<li><strong>Return cash</strong> if no project passes by 2029.</li>
+</ul>
+<p>In the illustrative model, this holds EBITDA near DKK 37bn in 2028–30 instead of sliding to DKK 34bn <span class="tag">S</span>.</p>
+<h2 class="newpage">1. Situation and problem</h2>
+<h3>1.1 What Ørsted does</h3>
+<p>Ørsted develops, builds, owns and runs wind farms, mainly at sea. Offshore wind uses 80% of its capital and earned 79% of segment EBITDA in the first nine months of 2026 <span class="tag">A</span>. The rest is US onshore wind, solar and batteries, plus Danish heat and power plants. Ørsted sold its European onshore business in April <span class="tag">F</span>.</p>
+<p>About 50% of 2026–30 revenue rises with inflation, 35% is fixed, and 15% moves with market prices <span class="tag">F</span>. That is stable, but the fixed part loses value when inflation and rates rise.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Ørsted's position <span class="tag">A</span></th>
+<th>Where value is won or lost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Develop</strong></td>
+<td>Strong but shrinking pipeline</td>
+<td>Highest risk, lowest certainty; write-offs start here</td>
+</tr>
+<tr>
+<td><strong>Build</strong></td>
+<td>Distinctive: 1.6 GW commissioned since August</td>
+<td>Cost and delay risk; one turbine supplier</td>
+</tr>
+<tr>
+<td><strong>Operate</strong></td>
+<td>Distinctive: large fleet, own service teams</td>
+<td>Availability 90%, down from 93% (part ramp-up)</td>
+</tr>
+<tr>
+<td><strong>Sell power</strong></td>
+<td>Good: 85% of 2026-30 revenue contracted</td>
+<td>35% is fixed without inflation cover</td>
+</tr>
+<tr>
+<td><strong>Fund</strong></td>
+<td>Rebuilt since 2025</td>
+<td>Selling stakes late left it exposed in 2025</td>
+</tr>
+</tbody>
+</table></div>
+<h3>1.2 What has changed</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Old problem</th>
+<th>Status in December 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weak balance sheet</td>
+<td>Repaired by a DKK 60bn rights issue and asset sales <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>US stop-work orders</td>
+<td>Revolution Wind running since October; Sunrise Wind about 60% built <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Hornsea 4 cancelled</td>
+<td>Back in development <span class="tag">F</span>, but its auction may slip <span class="tag">X</span></td>
+</tr>
+<tr>
+<td>US onshore for sale</td>
+<td>Sale reportedly dropped <span class="tag">X</span>; now described as a growth area <span class="tag">F</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>1.3 The problem that remains</h3>
+<p>Ørsted wrote off DKK 52bn between 2023 and September 2026. That equals 87% of what shareholders put in through the rights issue <span class="tag">A</span>. The write-offs are non-cash, but they show what the last growth cycle cost.</p>
+<p>Returns are the open question. Return on capital is 7.4% after adjustments and 3.2% as reported. The targets are about 11% for 2026–27 and above 13% for 2028–30 <span class="tag">F</span>.</p>
+<p><strong>How much of that gap is timing?</strong> Money in unfinished projects earns nothing yet. Leaving it all out would lift the 7.4% to 12.9% at most <span class="tag">A</span>. But past write-offs also flatter the figure: adding them back cuts it to 6.4% <span class="tag">A</span>. Finishing projects helps, yet some of the improvement only reflects a smaller capital base.</p>
+<blockquote>
+<p><strong>The question:</strong> where, how and at what return should Ørsted redeploy capital from 2027, so that it closes its growth gap and earns above its cost of capital while limiting country, interest-rate and construction risk?</p>
+</blockquote>
+<h2>2. Industry and market outlook</h2>
+<h3>2.1 Forces outside Ørsted's control</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>What is happening</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Political</td>
+<td>UK energy minister wants a "pause before AR9", the auction after next <span class="tag">X</span></td>
+<td>Dates can move</td>
+</tr>
+<tr>
+<td>Political</td>
+<td>Denmark, the Netherlands, Belgium and, in draft, Germany adopt price contracts (CfDs) <span class="tag">F</span></td>
+<td>Lower revenue risk</td>
+</tr>
+<tr>
+<td>Economic</td>
+<td>US discount rates up 1.25 points; DKK 6.0bn written off <span class="tag">F</span></td>
+<td>Rates drive value</td>
+</tr>
+<tr>
+<td>Legal</td>
+<td>Losing one US tax-credit bonus would cost Sunrise Wind DKK 5.2bn <span class="tag">F</span></td>
+<td>Policy risk is concentrated</td>
+</tr>
+<tr>
+<td>Social</td>
+<td>UK debate centres on household bills <span class="tag">X</span></td>
+<td>Pressure on prices</td>
+</tr>
+<tr>
+<td>Technological</td>
+<td>300 MW battery built at Hornsea 3 <span class="tag">F</span></td>
+<td>Better timing of sales</td>
+</tr>
+<tr>
+<td>Environmental</td>
+<td>Noise and wildlife consents</td>
+<td>Speed is an edge</td>
+</tr>
+</tbody>
+</table></div>
+<p>A CfD (contract for difference) fixes the price per unit: the state tops up low market prices and takes back high ones. For a developer, CfDs matter more than auction size.</p>
+<h3>2.2 Why profits are thin</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Force</th>
+<th>Strength</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rivalry</td>
+<td>High</td>
+<td>Five bids for Denmark's Hesselø site; RWE won 6.9 of 8.2 GW in UK AR7 <span class="tag">X</span></td>
+</tr>
+<tr>
+<td>Buyer power</td>
+<td>High</td>
+<td>Governments set price caps, volumes and dates</td>
+</tr>
+<tr>
+<td>Supplier power</td>
+<td>High</td>
+<td>All six Ørsted projects use Siemens Gamesa turbines <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>New entrants</td>
+<td>Low to medium</td>
+<td>Capital and skill are barriers, but state-backed bidders clear them</td>
+</tr>
+<tr>
+<td>Substitutes</td>
+<td>Medium</td>
+<td>Onshore wind, solar and gas compete for support</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So what <span class="tag">A</span>:</strong> developers are squeezed between governments that set the price and suppliers that set the cost. Profit comes from three choices: which contracts to accept, who shares the risk, and how well the fleet runs.</p>
+<h3>2.3 Outlook</h3>
+<p>Demand is not the problem. More than 15 GW will be auctioned in Ørsted's core markets within a year <span class="tag">F</span>, yet Europe connected only 2 GW offshore in 2025 <span class="tag">X</span>. Delivery lags ambition, so a plan that needs auctions to run on time is fragile.</p>
+<h2>3. Competitor benchmarking</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Ørsted</th>
+<th>RWE</th>
+<th>SSE</th>
+<th>Iberdrola</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Main business</strong></td>
+<td>Offshore wind (80% of capital)</td>
+<td>Wind, solar, gas, batteries, German grid</td>
+<td>UK networks, wind, hydro, gas</td>
+<td>Networks worldwide, renewables, retail</td>
+</tr>
+<tr>
+<td><strong>What wind must earn</strong></td>
+<td>Almost all growth</td>
+<td>24% of EBITDA from offshore wind</td>
+<td>30% of operating profit from renewables</td>
+<td>Networks earn 54% of EBITDA</td>
+</tr>
+<tr>
+<td><strong>Investment plan</strong></td>
+<td>About DKK 145bn, 2025-27; nothing announced beyond</td>
+<td>€35bn net, 2026-31</td>
+<td>£33bn to 2029/30, 80% networks</td>
+<td>62% of 9M 2026 spend in networks</td>
+</tr>
+<tr>
+<td><strong>How wind is funded</strong></td>
+<td>Now: partners before FID</td>
+<td>Partners and project debt; €2bn own money for +5 GW</td>
+<td>Partners; Dogger Bank 40% owned</td>
+<td>Own balance sheet and partners</td>
+</tr>
+<tr>
+<td><strong>Returns stated</strong></td>
+<td>150-300bp over WACC</td>
+<td>Above 8.5% IRR</td>
+<td>Not stated in sources read</td>
+<td>Not stated in sources read</td>
+</tr>
+<tr>
+<td><strong>Main risk</strong></td>
+<td>One technology, post-2027 gap</td>
+<td>Gas exposure, rising debt</td>
+<td>Delivery of grid build-out</td>
+<td>Regulation in UK, US, Brazil</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Sources: company reports <span class="tag">F</span>; Iberdrola from press summaries <span class="tag">X</span>. "Not stated" means not in the sources read.</em></p>
+<h3>Scores, 1 (weak) to 5 (strong) <span class="tag">A</span></h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Ørsted</th>
+<th>RWE</th>
+<th>SSE</th>
+<th>Iberdrola</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diversified earnings</td>
+<td>2</td>
+<td>4</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Protected revenue</td>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Offshore wind skill</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Funding flexibility</td>
+<td>4</td>
+<td>5</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Visible growth</td>
+<td>2</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Average</strong></td>
+<td><strong>3.4</strong></td>
+<td><strong>4.0</strong></td>
+<td><strong>4.0</strong></td>
+<td><strong>4.0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three lessons <span class="tag">A</span>:</strong></p>
+<ol>
+<li><strong>RWE grows with other people's money.</strong> It plans 5 GW net more offshore wind with €2bn of its own, or €0.4bn per GW <span class="tag">A</span>. Partners and project loans cover most of the rest <span class="tag">F</span>.</li>
+<li><strong>SSE and Iberdrola have a cushion.</strong> SSE puts 80% of its £33bn plan into networks <span class="tag">F</span>. They can wait for a fair price; Ørsted feels more pressure to win.</li>
+<li><strong>Ørsted leads on skill, not on structure.</strong> Ørsted reports all projects on time and on budget over 20 months <span class="tag">F</span>. Its gap is funding and focus, so the answer is better deals, not more engineering.</li>
+</ol>
+<p>Vattenfall won both Danish sites in August. Ørsted bid for one, lost, and pointed to "value over volume" <span class="tag">X</span>. That is early evidence the discipline is real.</p>
+<h3>SWOT summary</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Strengths</th>
+<th>Weaknesses</th>
+<th>Opportunities</th>
+<th>Threats</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Leading offshore fleet: 11.8 GW installed</td>
+<td>80% of capital in one technology</td>
+<td>15 GW of auctions in 12 months</td>
+<td>Interest rates and tax-credit rulings</td>
+</tr>
+<tr>
+<td>On-time, on-budget building over 20 months</td>
+<td>ROCE 7.4% against an 11% target</td>
+<td>CfDs spreading across Europe</td>
+<td>Subsidy expiry in the 2030s</td>
+</tr>
+<tr>
+<td>Liquidity above DKK 105bn</td>
+<td>Only 2.2 GW awarded beyond the programme</td>
+<td>6 GW of US onshore equipment with tax credits secured</td>
+<td>Better-diversified rivals bidding lower</td>
+</tr>
+</tbody>
+</table></div>
+<h2>4. Portfolio and geography</h2>
+<h3>4.1 Business areas</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Business</th>
+<th>Role <span class="tag">R</span></th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Offshore wind in operation</td>
+<td><strong>Core: improve</strong></td>
+<td>Availability fell to 90% from 93%, partly because new sites are starting up <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Offshore wind, new</td>
+<td><strong>Select</strong></td>
+<td>Distinctive skill, thin prices</td>
+</tr>
+<tr>
+<td>US onshore and storage</td>
+<td><strong>Bridge, capped</strong></td>
+<td>16% of capital; more than 6 GW of equipment qualifies for tax credits <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>US offshore</td>
+<td><strong>Finish only</strong></td>
+<td>About 21% of capital employed <span class="tag">A</span>; most 2026 write-offs <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Danish heat and power</td>
+<td><strong>Hold</strong></td>
+<td>Small and steady</td>
+</tr>
+</tbody>
+</table></div>
+<h3>4.2 Markets</h3>
+<figure class="chart"><svg role="img" aria-label="Where to compete. Amber means act now; grey means wait or share. Scores are my judgement." xmlns:xlink="http://www.w3.org/1999/xlink" width="503.798384pt" height="232.556727pt" viewBox="0 0 503.798384 232.556727" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c1figure_1">
+  <g id="c1patch_1">
+   <path d="M 0 232.556727 
+L 503.798384 232.556727 
+L 503.798384 0 
+L 0 0 
+L 0 232.556727 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c1axes_1">
+   <g id="c1patch_2">
+    <path d="M 38.689668 188.712 
+L 498.038384 188.712 
+L 498.038384 5.76 
+L 38.689668 5.76 
+L 38.689668 188.712 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c1matplotlib.axis_1">
+    <g id="c1xtick_1">
+     <g id="c1line2d_1">
+      <path d="M 90.888386 188.712 
+L 90.888386 5.76 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_2"/>
+     <g id="c1text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="90.888386" y="201.676355" transform="rotate(-0 90.888386 201.676355)">2</text>
+     </g>
+    </g>
+    <g id="c1xtick_2">
+     <g id="c1line2d_3">
+      <path d="M 195.285821 188.712 
+L 195.285821 5.76 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_4"/>
+     <g id="c1text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="195.285821" y="201.676355" transform="rotate(-0 195.285821 201.676355)">3</text>
+     </g>
+    </g>
+    <g id="c1xtick_3">
+     <g id="c1line2d_5">
+      <path d="M 299.683257 188.712 
+L 299.683257 5.76 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_6"/>
+     <g id="c1text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="299.683257" y="201.676355" transform="rotate(-0 299.683257 201.676355)">4</text>
+     </g>
+    </g>
+    <g id="c1xtick_4">
+     <g id="c1line2d_7">
+      <path d="M 404.080692 188.712 
+L 404.080692 5.76 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_8"/>
+     <g id="c1text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="404.080692" y="201.676355" transform="rotate(-0 404.080692 201.676355)">5</text>
+     </g>
+    </g>
+    <g id="c1text_5">
+     <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="268.364026" y="224.060633" transform="rotate(-0 268.364026 224.060633)">Ørsted's ability to win (1–5)</text>
+    </g>
+   </g>
+   <g id="c1matplotlib.axis_2">
+    <g id="c1ytick_1">
+     <g id="c1line2d_9">
+      <path d="M 38.689668 188.712 
+L 498.038384 188.712 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_10"/>
+     <g id="c1text_6">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="35.189668" y="193.444178" transform="rotate(-0 35.189668 193.444178)">1</text>
+     </g>
+    </g>
+    <g id="c1ytick_2">
+     <g id="c1line2d_11">
+      <path d="M 38.689668 136.44 
+L 498.038384 136.44 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_12"/>
+     <g id="c1text_7">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="35.189668" y="141.172178" transform="rotate(-0 35.189668 141.172178)">2</text>
+     </g>
+    </g>
+    <g id="c1ytick_3">
+     <g id="c1line2d_13">
+      <path d="M 38.689668 84.168 
+L 498.038384 84.168 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_14"/>
+     <g id="c1text_8">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="35.189668" y="88.900178" transform="rotate(-0 35.189668 88.900178)">3</text>
+     </g>
+    </g>
+    <g id="c1ytick_4">
+     <g id="c1line2d_15">
+      <path d="M 38.689668 31.896 
+L 498.038384 31.896 
+" clip-path="url(#c1p863680ded6)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c1line2d_16"/>
+     <g id="c1text_9">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="35.189668" y="36.628178" transform="rotate(-0 35.189668 36.628178)">4</text>
+     </g>
+    </g>
+    <g id="c1text_10">
+     <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="15.224355" y="97.236" transform="rotate(-90 15.224355 97.236)">Market attractiveness (1–5)</text>
+    </g>
+   </g>
+   <g id="c1patch_3">
+    <path d="M 38.689668 188.712 
+L 498.038384 188.712 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="c1PathCollection_1">
+    <defs>
+     <path id="c1mf8652ca6c8" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #b45309"/>
+    </defs>
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1mf8652ca6c8" x="351.881974" y="49.32" style="fill: #b45309; stroke: #b45309"/>
+    </g>
+   </g>
+   <g id="c1text_11">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="361.881974" y="52.32" transform="rotate(-0 361.881974 52.32)">UK</text>
+   </g>
+   <g id="c1PathCollection_2">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1mf8652ca6c8" x="299.683257" y="31.896" style="fill: #b45309; stroke: #b45309"/>
+    </g>
+   </g>
+   <g id="c1text_12">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="307.683257" y="23.896" transform="rotate(-0 307.683257 23.896)">Poland</text>
+   </g>
+   <g id="c1PathCollection_3">
+    <defs>
+     <path id="c1me7b9790846" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #a8a29e"/>
+    </defs>
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1me7b9790846" x="247.484539" y="66.744" style="fill: #a8a29e; stroke: #a8a29e"/>
+    </g>
+   </g>
+   <g id="c1text_13">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="247.484539" y="86.744" transform="rotate(-0 247.484539 86.744)">Germany</text>
+   </g>
+   <g id="c1PathCollection_4">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1me7b9790846" x="195.285821" y="66.744" style="fill: #a8a29e; stroke: #a8a29e"/>
+    </g>
+   </g>
+   <g id="c1text_14">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="195.285821" y="56.744" transform="rotate(-0 195.285821 56.744)">Denmark</text>
+   </g>
+   <g id="c1PathCollection_5">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1me7b9790846" x="143.087103" y="66.744" style="fill: #a8a29e; stroke: #a8a29e"/>
+    </g>
+   </g>
+   <g id="c1text_15">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="135.087103" y="58.744" transform="rotate(-0 135.087103 58.744)">Netherlands</text>
+   </g>
+   <g id="c1PathCollection_6">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1me7b9790846" x="299.683257" y="119.016" style="fill: #a8a29e; stroke: #a8a29e"/>
+    </g>
+   </g>
+   <g id="c1text_16">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="307.683257" y="123.016" transform="rotate(-0 307.683257 123.016)">Taiwan</text>
+   </g>
+   <g id="c1PathCollection_7">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1mf8652ca6c8" x="299.683257" y="66.744" style="fill: #b45309; stroke: #b45309"/>
+    </g>
+   </g>
+   <g id="c1text_17">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="307.683257" y="82.744" transform="rotate(-0 307.683257 82.744)">US onshore</text>
+   </g>
+   <g id="c1PathCollection_8">
+    <g clip-path="url(#c1p863680ded6)">
+     <use xlink:href="#c1me7b9790846" x="90.888386" y="171.288" style="fill: #a8a29e; stroke: #a8a29e"/>
+    </g>
+   </g>
+   <g id="c1text_18">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="98.888386" y="175.288" transform="rotate(-0 98.888386 175.288)">US offshore</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c1p863680ded6">
+   <rect x="38.689668" y="5.76" width="459.348716" height="182.952"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 1.</b> Where to compete. Amber means act now; grey means wait or share. Scores are my judgement <span class="tag">A</span>.</figcaption></figure>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Market</th>
+<th>Stance <span class="tag">R</span></th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UK</td>
+<td>Bid selectively</td>
+<td>Indexed 20-year CfD; Hornsea 4 ready for AR9, which may slip</td>
+</tr>
+<tr>
+<td>Poland</td>
+<td>Build next</td>
+<td>Baltica 3 (1,045 MW) awarded and next to Baltica 2; indexed CfD model</td>
+</tr>
+<tr>
+<td>Germany</td>
+<td>Wait for CfD</td>
+<td>Draft law tries an unsubsidised round first, then CfD</td>
+</tr>
+<tr>
+<td>Denmark</td>
+<td>Wait</td>
+<td>Lost 2026 round; next site due 2028</td>
+</tr>
+<tr>
+<td>Netherlands</td>
+<td>Partner only</td>
+<td>2 GW tender with CfDs planned; small local fleet</td>
+</tr>
+<tr>
+<td>Taiwan</td>
+<td>Partner only</td>
+<td>Bid in Round 3.3, result pending; fixed-price contracts</td>
+</tr>
+<tr>
+<td>US onshore</td>
+<td>Grow with a cap</td>
+<td>6 GW safe-harboured; data-centre demand; sale reportedly dropped</td>
+</tr>
+<tr>
+<td>US offshore</td>
+<td>Finish, start nothing</td>
+<td>Complete Sunrise Wind only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The country order follows how each market shares risk, not its size. Poland ranks high because Baltica 3 is already awarded and sits beside Baltica 2. Confidence is lowest for the Netherlands.</p>
+<h3>4.3 Partnerships</h3>
+<p>In the last cycle Ørsted often built first and sold stakes later. When it kept all of Sunrise Wind instead of selling a stake, it raised DKK 60bn from shareholders to cover that and wider needs <span class="tag">F</span>. Management now says partners will come in earlier <span class="tag">F</span>. I would make that a rule rather than a preference.</p>
+<h2>5. Investment and financial analysis</h2>
+<p><em>All of Section 5 is illustrative <span class="tag">S</span> unless labelled. The wind farm is generic, uses UK government cost averages and represents no Ørsted project. Ørsted does not publish project returns.</em></p>
+<h3>5.1 Do new projects pay?</h3>
+<figure class="chart"><svg role="img" aria-label="Yearly return on a generic offshore wind farm, before tax and debt, after inflation. Shaded: the UK government&#x27;s hurdle range." xmlns:xlink="http://www.w3.org/1999/xlink" width="504.221416pt" height="242.08983pt" viewBox="0 0 504.221416 242.08983" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c2figure_1">
+  <g id="c2patch_1">
+   <path d="M 0 242.08983 
+L 504.221416 242.08983 
+L 504.221416 0 
+L 0 0 
+L 0 242.08983 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c2axes_1">
+   <g id="c2patch_2">
+    <path d="M 171.233906 236.32983 
+L 498.461416 236.32983 
+L 498.461416 14.56983 
+L 171.233906 14.56983 
+L 171.233906 236.32983 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c2patch_3">
+    <path d="M 388.393981 236.32983 
+L 486.562234 236.32983 
+L 486.562234 14.56983 
+L 388.393981 14.56983 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #ffc900; opacity: 0.22"/>
+   </g>
+   <g id="c2patch_4">
+    <path d="M 171.233906 58.190753 
+L 443.877203 58.190753 
+L 443.877203 44.056599 
+L 171.233906 44.056599 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_5">
+    <path d="M 171.233906 82.559984 
+L 413.206106 82.559984 
+L 413.206106 68.42583 
+L 171.233906 68.42583 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_6">
+    <path d="M 171.233906 106.929215 
+L 394.115837 106.929215 
+L 394.115837 92.795061 
+L 171.233906 92.795061 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_7">
+    <path d="M 171.233906 131.298446 
+L 365.493006 131.298446 
+L 365.493006 117.164292 
+L 171.233906 117.164292 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #b45309"/>
+   </g>
+   <g id="c2patch_8">
+    <path d="M 171.233906 155.667676 
+L 349.014127 155.667676 
+L 349.014127 141.533523 
+L 171.233906 141.533523 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_9">
+    <path d="M 171.233906 180.036907 
+L 310.286256 180.036907 
+L 310.286256 165.902753 
+L 171.233906 165.902753 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_10">
+    <path d="M 171.233906 204.406138 
+L 290.124374 204.406138 
+L 290.124374 190.271984 
+L 171.233906 190.271984 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2patch_11">
+    <path d="M 171.233906 228.775369 
+L 256.929237 228.775369 
+L 256.929237 214.641215 
+L 171.233906 214.641215 
+z
+" clip-path="url(#c2pac11394c94)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c2matplotlib.axis_1"/>
+   <g id="c2matplotlib.axis_2">
+    <g id="c2ytick_1">
+     <g id="c2line2d_1"/>
+     <g id="c2text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="55.855854" transform="rotate(-0 167.733906 55.855854)">Low cost and more wind</text>
+     </g>
+    </g>
+    <g id="c2ytick_2">
+     <g id="c2line2d_2"/>
+     <g id="c2text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="80.225085" transform="rotate(-0 167.733906 80.225085)">Low construction cost</text>
+     </g>
+    </g>
+    <g id="c2ytick_3">
+     <g id="c2line2d_3"/>
+     <g id="c2text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="104.594316" transform="rotate(-0 167.733906 104.594316)">More wind (51% output)</text>
+     </g>
+    </g>
+    <g id="c2ytick_4">
+     <g id="c2line2d_4"/>
+     <g id="c2text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="128.963546" transform="rotate(-0 167.733906 128.963546)">Base: AR7 price</text>
+     </g>
+    </g>
+    <g id="c2ytick_5">
+     <g id="c2line2d_5"/>
+     <g id="c2text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="153.336459" transform="rotate(-0 167.733906 153.336459)">One-year delay</text>
+     </g>
+    </g>
+    <g id="c2ytick_6">
+     <g id="c2line2d_6"/>
+     <g id="c2text_6">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="177.702008" transform="rotate(-0 167.733906 177.702008)">High construction cost</text>
+     </g>
+    </g>
+    <g id="c2ytick_7">
+     <g id="c2line2d_7"/>
+     <g id="c2text_7">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="202.071239" transform="rotate(-0 167.733906 202.071239)">Cost +15%, delay, less wind</text>
+     </g>
+    </g>
+    <g id="c2ytick_8">
+     <g id="c2line2d_8"/>
+     <g id="c2text_8">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="167.733906" y="226.44047" transform="rotate(-0 167.733906 226.44047)">Price not indexed</text>
+     </g>
+    </g>
+   </g>
+   <g id="c2text_9">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="447.446957" y="54.487934" transform="rotate(-0 447.446957 54.487934)">9.2%</text>
+   </g>
+   <g id="c2text_10">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="416.775861" y="78.857165" transform="rotate(-0 416.775861 78.857165)">8.1%</text>
+   </g>
+   <g id="c2text_11">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="397.685592" y="103.226396" transform="rotate(-0 397.685592 103.226396)">7.5%</text>
+   </g>
+   <g id="c2text_12">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="369.062761" y="127.595627" transform="rotate(-0 369.062761 127.595627)">6.5%</text>
+   </g>
+   <g id="c2text_13">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="352.583881" y="151.964857" transform="rotate(-0 352.583881 151.964857)">6.0%</text>
+   </g>
+   <g id="c2text_14">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="313.856011" y="176.334088" transform="rotate(-0 313.856011 176.334088)">4.7%</text>
+   </g>
+   <g id="c2text_15">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="293.694129" y="200.703319" transform="rotate(-0 293.694129 200.703319)">4.0%</text>
+   </g>
+   <g id="c2text_16">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="260.498991" y="225.07255" transform="rotate(-0 260.498991 225.07255)">2.9%</text>
+   </g>
+   <g id="c2text_17">
+    <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(397.858576 16.206084)">Official hurdle</text>
+    <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(406.398967 30.35501)">7.3–10.6%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c2pac11394c94">
+   <rect x="171.233906" y="14.56983" width="327.22751" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 2.</b> Yearly return on a generic offshore wind farm, before tax and debt, after inflation. Shaded: the UK government&#x27;s hurdle range <span class="tag">S</span>.</figcaption></figure>
+<p>At the UK's AR7 price of £91.20 per MWh, the base case returns 6.5%. To reach the government's hurdle range it would need £96 to £119. Only a developer with low costs and better wind clears the low end comfortably.</p>
+<p>This does not mean AR7 winners will lose money: they may have lower costs or accept lower returns. It does mean <strong>an average developer should not bid at that price</strong>.</p>
+<p>Three findings matter for strategy:</p>
+<ul>
+<li><strong>Indexation matters most.</strong> The same price without inflation cover returns 2.9%.</li>
+<li><strong>Delay is costly but survivable.</strong> One year takes about half a point off.</li>
+<li><strong>Problems arrive together.</strong> Cost +15%, a delay and weaker wind cut the return to 4.0%.</li>
+</ul>
+<h3>5.2 How much can Ørsted afford?</h3>
+<figure class="chart"><svg role="img" aria-label="New offshore wind Ørsted could fund in 2028–30 while staying at its 30% credit floor, by ownership share." xmlns:xlink="http://www.w3.org/1999/xlink" width="504.228258pt" height="155.664pt" viewBox="0 0 504.228258 155.664" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c3figure_1">
+  <g id="c3patch_1">
+   <path d="M 0 155.664 
+L 504.228258 155.664 
+L 504.228258 0 
+L 0 0 
+L 0 155.664 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c3axes_1">
+   <g id="c3patch_2">
+    <path d="M 72.848281 149.904 
+L 498.468258 149.904 
+L 498.468258 5.76 
+L 72.848281 5.76 
+L 72.848281 149.904 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c3patch_3">
+    <path d="M 72.848281 28.692 
+L 162.277994 28.692 
+L 162.277994 12.312 
+L 72.848281 12.312 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #b45309"/>
+   </g>
+   <g id="c3patch_4">
+    <path d="M 72.848281 76.868471 
+L 251.707706 76.868471 
+L 251.707706 60.488471 
+L 72.848281 60.488471 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #b45309"/>
+   </g>
+   <g id="c3patch_5">
+    <path d="M 72.848281 125.044941 
+L 430.567131 125.044941 
+L 430.567131 108.664941 
+L 72.848281 108.664941 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #b45309"/>
+   </g>
+   <g id="c3patch_6">
+    <path d="M 72.848281 46.999059 
+L 121.885491 46.999059 
+L 121.885491 30.619059 
+L 72.848281 30.619059 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c3patch_7">
+    <path d="M 72.848281 95.175529 
+L 170.9227 95.175529 
+L 170.9227 78.795529 
+L 72.848281 78.795529 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c3patch_8">
+    <path d="M 72.848281 143.352 
+L 268.99712 143.352 
+L 268.99712 126.972 
+L 72.848281 126.972 
+z
+" clip-path="url(#c3pc4895b3c4c)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c3matplotlib.axis_1"/>
+   <g id="c3matplotlib.axis_2">
+    <g id="c3ytick_1">
+     <g id="c3line2d_1"/>
+     <g id="c3text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="69.348281" y="34.391389" transform="rotate(-0 69.348281 34.391389)">Own 100%</text>
+     </g>
+    </g>
+    <g id="c3ytick_2">
+     <g id="c3line2d_2"/>
+     <g id="c3text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="69.348281" y="82.567859" transform="rotate(-0 69.348281 82.567859)">Own 50%</text>
+     </g>
+    </g>
+    <g id="c3ytick_3">
+     <g id="c3line2d_3"/>
+     <g id="c3text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="69.348281" y="130.74433" transform="rotate(-0 69.348281 130.74433)">Own 25%</text>
+     </g>
+    </g>
+   </g>
+   <g id="c3text_4">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="167.188994" y="23.866258" transform="rotate(-0 167.188994 23.866258)">2.7 GW</text>
+   </g>
+   <g id="c3text_5">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="126.796491" y="42.173317" transform="rotate(-0 126.796491 42.173317)">1.5 GW</text>
+   </g>
+   <g id="c3text_6">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="256.618706" y="72.042728" transform="rotate(-0 256.618706 72.042728)">5.5 GW</text>
+   </g>
+   <g id="c3text_7">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="175.8337" y="90.349787" transform="rotate(-0 175.8337 90.349787)">3.0 GW</text>
+   </g>
+   <g id="c3text_8">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="435.478131" y="120.219199" transform="rotate(-0 435.478131 120.219199)">10.9 GW</text>
+   </g>
+   <g id="c3text_9">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="273.908119" y="138.526258" transform="rotate(-0 273.908119 138.526258)">6.0 GW</text>
+   </g>
+   <g id="c3legend_1">
+    <g id="c3patch_9">
+     <path d="M 328.986852 26.924355 
+L 354.986852 26.924355 
+L 354.986852 17.824355 
+L 328.986852 17.824355 
+z
+" style="fill: #b45309"/>
+    </g>
+    <g id="c3text_10">
+     <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="365.386852" y="26.924355" transform="rotate(-0 365.386852 26.924355)">Base</text>
+    </g>
+    <g id="c3patch_10">
+     <path d="M 328.986852 45.624551 
+L 354.986852 45.624551 
+L 354.986852 36.524551 
+L 328.986852 36.524551 
+z
+" style="fill: #a8a29e"/>
+    </g>
+    <g id="c3text_11">
+     <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="365.386852" y="45.624551" transform="rotate(-0 365.386852 45.624551)">Cash flow 15% lower</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c3pc4895b3c4c">
+   <rect x="72.848281" y="5.76" width="425.619977" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 3.</b> New offshore wind Ørsted could fund in 2028–30 while staying at its 30% credit floor, by ownership share <span class="tag">S</span>.</figcaption></figure>
+<p>Wholly owned, Ørsted could fund about 2.7 GW. At half ownership it is 5.5 GW. If cash flow came in 15% lower, the first figure falls to 1.5 GW. With more than 15 GW on offer, <strong>ownership share is the main lever</strong>. Management says it plans by value rather than by this ratio <span class="tag">F</span>, so treat it as a safety check.</p>
+<h3>5.3 Can auctions fill the gap?</h3>
+<figure class="chart"><svg role="img" aria-label="Illustrative EBITDA, DKK bn. Starts at the company&#x27;s 2027 floor; assumes DKK 1bn a year of expiring support." xmlns:xlink="http://www.w3.org/1999/xlink" width="504.607381pt" height="187.996195pt" viewBox="0 0 504.607381 187.996195" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c4figure_1">
+  <g id="c4patch_1">
+   <path d="M -0 187.996195 
+L 504.607381 187.996195 
+L 504.607381 0 
+L -0 0 
+L -0 187.996195 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c4axes_1">
+   <g id="c4patch_2">
+    <path d="M 23.718438 166.536 
+L 333.959597 166.536 
+L 333.959597 5.76 
+L 23.718438 5.76 
+L 23.718438 166.536 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c4matplotlib.axis_1">
+    <g id="c4xtick_1">
+     <g id="c4line2d_1"/>
+     <g id="c4text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="37.820308" y="179.500355" transform="rotate(-0 37.820308 179.500355)">2027</text>
+     </g>
+    </g>
+    <g id="c4xtick_2">
+     <g id="c4line2d_2"/>
+     <g id="c4text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="84.826545" y="179.500355" transform="rotate(-0 84.826545 179.500355)">2028</text>
+     </g>
+    </g>
+    <g id="c4xtick_3">
+     <g id="c4line2d_3"/>
+     <g id="c4text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="131.832781" y="179.500355" transform="rotate(-0 131.832781 179.500355)">2029</text>
+     </g>
+    </g>
+    <g id="c4xtick_4">
+     <g id="c4line2d_4"/>
+     <g id="c4text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="178.839017" y="179.500355" transform="rotate(-0 178.839017 179.500355)">2030</text>
+     </g>
+    </g>
+    <g id="c4xtick_5">
+     <g id="c4line2d_5"/>
+     <g id="c4text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="225.845254" y="179.500355" transform="rotate(-0 225.845254 179.500355)">2031</text>
+     </g>
+    </g>
+    <g id="c4xtick_6">
+     <g id="c4line2d_6"/>
+     <g id="c4text_6">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="272.85149" y="179.500355" transform="rotate(-0 272.85149 179.500355)">2032</text>
+     </g>
+    </g>
+    <g id="c4xtick_7">
+     <g id="c4line2d_7"/>
+     <g id="c4text_7">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="319.857726" y="179.500355" transform="rotate(-0 319.857726 179.500355)">2033</text>
+     </g>
+    </g>
+   </g>
+   <g id="c4matplotlib.axis_2">
+    <g id="c4ytick_1">
+     <g id="c4line2d_8">
+      <path d="M 23.718438 166.536 
+L 333.959597 166.536 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c4line2d_9"/>
+     <g id="c4text_8">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="20.218438" y="171.268178" transform="rotate(-0 20.218438 171.268178)">28</text>
+     </g>
+    </g>
+    <g id="c4ytick_2">
+     <g id="c4line2d_10">
+      <path d="M 23.718438 117.066462 
+L 333.959597 117.066462 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c4line2d_11"/>
+     <g id="c4text_9">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="20.218438" y="121.798639" transform="rotate(-0 20.218438 121.798639)">32</text>
+     </g>
+    </g>
+    <g id="c4ytick_3">
+     <g id="c4line2d_12">
+      <path d="M 23.718438 67.596923 
+L 333.959597 67.596923 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c4line2d_13"/>
+     <g id="c4text_10">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="20.218438" y="72.329101" transform="rotate(-0 20.218438 72.329101)">36</text>
+     </g>
+    </g>
+    <g id="c4ytick_4">
+     <g id="c4line2d_14">
+      <path d="M 23.718438 18.127385 
+L 333.959597 18.127385 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="c4line2d_15"/>
+     <g id="c4text_11">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="20.218438" y="22.859562" transform="rotate(-0 20.218438 22.859562)">40</text>
+     </g>
+    </g>
+   </g>
+   <g id="c4line2d_16">
+    <path d="M 37.820308 117.066462 
+L 84.826545 67.596923 
+L 131.832781 79.964308 
+L 178.839017 92.331692 
+L 225.845254 104.699077 
+L 272.85149 117.066462 
+L 319.857726 129.433846 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #a8a29e; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="c4line2d_17">
+    <path d="M 37.820308 117.066462 
+L 84.826545 67.596923 
+L 131.832781 79.964308 
+L 178.839017 92.331692 
+L 225.845254 104.699077 
+L 272.85149 97.526412 
+L 319.857726 90.353746 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #57534e; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="c4line2d_18">
+    <path d="M 37.820308 117.066462 
+L 84.826545 53.792974 
+L 131.832781 52.35641 
+L 178.839017 50.919846 
+L 225.845254 55.666975 
+L 272.85149 40.874053 
+L 319.857726 33.701388 
+" clip-path="url(#c4pd8205e650a)" style="fill: none; stroke: #b45309; stroke-width: 3; stroke-linecap: round"/>
+   </g>
+   <g id="c4patch_3">
+    <path d="M 23.718438 166.536 
+L 333.959597 166.536 
+" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="c4text_12">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="325.498475" y="132.798104" transform="rotate(-0 325.498475 132.798104)">A. No new investment: 31</text>
+   </g>
+   <g id="c4text_13">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #57534e" x="325.498475" y="93.717877" transform="rotate(-0 325.498475 93.717877)">B. Auction wins only: 34</text>
+   </g>
+   <g id="c4text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #b45309" x="325.498475" y="37.065519" transform="rotate(-0 325.498475 37.065519)">C. Operate, bridge, build: 39</text>
+   </g>
+   <g id="c4text_15">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="37.820308" y="136.854277" transform="rotate(-0 37.820308 136.854277)">Company floor: 32</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c4pd8205e650a">
+   <rect x="23.718438" y="5.76" width="310.24116" height="160.776"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 4.</b> Illustrative EBITDA, DKK bn <span class="tag">S</span>. Starts at the company&#x27;s 2027 floor; assumes DKK 1bn a year of expiring support.</figcaption></figure>
+<p>Auction wins alone change nothing until about 2032. Onshore and efficiency carry 2028–31. US onshore earnings include tax credits that will fall away, so scenario C is the upper end.</p>
+<p><strong>Hypotheses tested.</strong> <em>Auctions cannot fill 2028–30:</em> supported. <em>Risk terms matter more than volume:</em> supported for indexation; construction cost matters almost as much. <em>Focus only works with early partners:</em> supported by the funding test, though RWE shows one route, not proof.</p>
+<h2>6. Strategic options</h2>
+<p>I scored five options against seven weighted criteria.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Criterion (weight)</th>
+<th>O1 Auction-led</th>
+<th>O2 Select and partner</th>
+<th>O3 US onshore</th>
+<th>O4 Operate and return</th>
+<th>O5 Diversify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earnings in 2028-30 (15%)</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Growth after 2030 (15%)</td>
+<td>5</td>
+<td>4</td>
+<td>3</td>
+<td>1</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Return above cost of capital (20%)</td>
+<td>2</td>
+<td>4</td>
+<td>3</td>
+<td>4</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Risk containment (20%)</td>
+<td>2</td>
+<td>4</td>
+<td>2</td>
+<td>5</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Fits the credit floor (10%)</td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Uses Ørsted's advantage (10%)</td>
+<td>5</td>
+<td>5</td>
+<td>3</td>
+<td>4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Practical to deliver (10%)</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Weighted score</strong></td>
+<td><strong>2.60</strong></td>
+<td><strong>3.55</strong></td>
+<td><strong>3.05</strong></td>
+<td><strong>3.80</strong></td>
+<td><strong>2.35</strong></td>
+</tr>
+</tbody>
+</table></div>
+<figure class="chart"><svg role="img" aria-label="Weighted score, and how often each option ranks first across 10,000 random weightings." xmlns:xlink="http://www.w3.org/1999/xlink" width="504.968353pt" height="155.664pt" viewBox="0 0 504.968353 155.664" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c5figure_1">
+  <g id="c5patch_1">
+   <path d="M 0 155.664 
+L 504.968353 155.664 
+L 504.968353 0 
+L 0 0 
+L 0 155.664 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c5axes_1">
+   <g id="c5patch_2">
+    <path d="M 184.107969 149.904 
+L 496.351255 149.904 
+L 496.351255 5.76 
+L 184.107969 5.76 
+L 184.107969 149.904 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c5patch_3">
+    <path d="M 184.107969 28.906585 
+L 395.987342 28.906585 
+L 395.987342 12.312 
+L 184.107969 12.312 
+z
+" clip-path="url(#c5pc38d2fb7d6)" style="fill: #b45309"/>
+   </g>
+   <g id="c5patch_4">
+    <path d="M 184.107969 57.517939 
+L 382.047909 57.517939 
+L 382.047909 40.923354 
+L 184.107969 40.923354 
+z
+" clip-path="url(#c5pc38d2fb7d6)" style="fill: #b45309"/>
+   </g>
+   <g id="c5patch_5">
+    <path d="M 184.107969 86.129293 
+L 354.169045 86.129293 
+L 354.169045 69.534707 
+L 184.107969 69.534707 
+z
+" clip-path="url(#c5pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c5patch_6">
+    <path d="M 184.107969 114.740646 
+L 329.078066 114.740646 
+L 329.078066 98.146061 
+L 184.107969 98.146061 
+z
+" clip-path="url(#c5pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c5patch_7">
+    <path d="M 184.107969 143.352 
+L 315.138634 143.352 
+L 315.138634 126.757415 
+L 184.107969 126.757415 
+z
+" clip-path="url(#c5pc38d2fb7d6)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c5matplotlib.axis_1"/>
+   <g id="c5matplotlib.axis_2">
+    <g id="c5ytick_1">
+     <g id="c5line2d_1"/>
+     <g id="c5text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="25.345152" transform="rotate(-0 180.607969 25.345152)">Operate and return</text>
+     </g>
+    </g>
+    <g id="c5ytick_2">
+     <g id="c5line2d_2"/>
+     <g id="c5text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="53.952824" transform="rotate(-0 180.607969 53.952824)">Selective build and partner</text>
+     </g>
+    </g>
+    <g id="c5ytick_3">
+     <g id="c5line2d_3"/>
+     <g id="c5text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="82.564178" transform="rotate(-0 180.607969 82.564178)">US onshore and storage</text>
+     </g>
+    </g>
+    <g id="c5ytick_4">
+     <g id="c5line2d_4"/>
+     <g id="c5text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="111.175531" transform="rotate(-0 180.607969 111.175531)">Auction-led regrowth</text>
+     </g>
+    </g>
+    <g id="c5ytick_5">
+     <g id="c5line2d_5"/>
+     <g id="c5text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #191919" x="180.607969" y="139.786885" transform="rotate(-0 180.607969 139.786885)">Integrated-utility diversification</text>
+     </g>
+    </g>
+   </g>
+   <g id="c5text_6">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="398.775228" y="23.97355" transform="rotate(-0 398.775228 23.97355)">3.80   first in 68%</text>
+   </g>
+   <g id="c5text_7">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="384.835796" y="52.584904" transform="rotate(-0 384.835796 52.584904)">3.55   first in 26%</text>
+   </g>
+   <g id="c5text_8">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="356.956931" y="81.196258" transform="rotate(-0 356.956931 81.196258)">3.05   first in 4%</text>
+   </g>
+   <g id="c5text_9">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="331.865953" y="109.807612" transform="rotate(-0 331.865953 109.807612)">2.60   first in 2%</text>
+   </g>
+   <g id="c5text_10">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="317.92652" y="138.418965" transform="rotate(-0 317.92652 138.418965)">2.35   first in 0%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c5pc38d2fb7d6">
+   <rect x="184.107969" y="5.76" width="312.243287" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 5.</b> Weighted score, and how often each option ranks first across 10,000 random weightings <span class="tag">A</span>.</figcaption></figure>
+<p><strong>The result is not what I expected.</strong> O4 wins under five of six weight sets and 68% of random weightings. O2 wins only when long-term growth matters most. O5 fails because Ørsted would have to buy networks at full price, with no experience of running them.</p>
+<p><strong>Neither leader is enough alone.</strong> O4 scores 1 on growth after 2030; O2 scores 1 on 2028–30 earnings. They fail in opposite periods and draw on the same skills. That makes them a sequence, not rivals. The scores are my judgements and can be changed in the workbook.</p>
+<h2>7. Recommendation and implementation</h2>
+<h3>7.1 Operate first, build selectively</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Priority <span class="tag">R</span></th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Finish</strong></td>
+<td>Complete Sunrise, Baltica 2 and Hornsea 3. Start no new US offshore</td>
+</tr>
+<tr>
+<td><strong>2. Operate</strong></td>
+<td>Raise availability, finish the 2,000-post reduction, extend asset lives</td>
+</tr>
+<tr>
+<td><strong>3. Bridge</strong></td>
+<td>About DKK 4bn a year into US onshore <span class="tag">S</span>, part-partnered</td>
+</tr>
+<tr>
+<td><strong>4. Select</strong></td>
+<td>At most one new offshore commitment a year, through all five gates</td>
+</tr>
+<tr>
+<td><strong>5. Return</strong></td>
+<td>Grow the dividend; return surplus if nothing passes by 2029</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The five gates <span class="tag">R</span>.</strong> Every project must pass all five before the final investment decision (FID). Only the Board can waive one, and must say so publicly.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Revenue</strong></td>
+<td>Two-sided CfD of 15+ years, inflation-indexed. If nominal: rates and costs locked at FID</td>
+</tr>
+<tr>
+<td><strong>Return</strong></td>
+<td>At least 150bp over cost of capital after a stress of +100bp rates, +15% cost and a one-year delay</td>
+</tr>
+<tr>
+<td><strong>Partner</strong></td>
+<td>Partner for 50% signed before FID, at a price that does not depend on later sale</td>
+</tr>
+<tr>
+<td><strong>Exposure</strong></td>
+<td>No project above 10% of capital employed; no country above 15% in unfinished assets <span class="tag">S</span></td>
+</tr>
+<tr>
+<td><strong>Supply</strong></td>
+<td>A second turbine bid, or a fixed price with delay damages</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sunrise Wind would fail the exposure gate today: it equals about 13% of capital employed <span class="tag">A</span>.</p>
+<h3>7.2 Roadmap</h3>
+<figure class="chart"><svg role="img" aria-label="Five-year roadmap." xmlns:xlink="http://www.w3.org/1999/xlink" width="504.703144pt" height="337.684195pt" viewBox="0 0 504.703144 337.684195" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ 
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c6figure_1">
+  <g id="c6patch_1">
+   <path d="M 0 337.684195 
+L 504.703144 337.684195 
+L 504.703144 0 
+L 0 0 
+L 0 337.684195 
+z
+" style="fill: none"/>
+  </g>
+  <g id="c6axes_1">
+   <g id="c6patch_2">
+    <path d="M 200.043125 331.924195 
+L 498.943144 331.924195 
+L 498.943144 21.460195 
+L 200.043125 21.460195 
+L 200.043125 331.924195 
+z
+" style="fill: none"/>
+   </g>
+   <g id="c6line2d_1">
+    <path d="M 200.043125 331.924195 
+L 200.043125 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6line2d_2">
+    <path d="M 259.823129 331.924195 
+L 259.823129 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6line2d_3">
+    <path d="M 319.603133 331.924195 
+L 319.603133 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6line2d_4">
+    <path d="M 379.383137 331.924195 
+L 379.383137 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6line2d_5">
+    <path d="M 439.16314 331.924195 
+L 439.16314 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6line2d_6">
+    <path d="M 498.943144 331.924195 
+L 498.943144 21.460195 
+" clip-path="url(#c6p0587acf81c)" style="fill: none; stroke: #e6e6e6; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="c6patch_3">
+    <path d="M 200.043125 54.036494 
+L 289.713131 54.036494 
+L 289.713131 35.572195 
+L 200.043125 35.572195 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #1f2937"/>
+   </g>
+   <g id="c6patch_4">
+    <path d="M 200.043125 87.008457 
+L 259.823129 87.008457 
+L 259.823129 68.544158 
+L 200.043125 68.544158 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #1f2937"/>
+   </g>
+   <g id="c6patch_5">
+    <path d="M 200.043125 119.98042 
+L 379.383137 119.98042 
+L 379.383137 101.516121 
+L 200.043125 101.516121 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #b45309"/>
+   </g>
+   <g id="c6patch_6">
+    <path d="M 229.933127 152.952382 
+L 409.273139 152.952382 
+L 409.273139 134.488083 
+L 229.933127 134.488083 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #b45309"/>
+   </g>
+   <g id="c6patch_7">
+    <path d="M 200.043125 185.924345 
+L 439.16314 185.924345 
+L 439.16314 167.460046 
+L 200.043125 167.460046 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #f59e0b"/>
+   </g>
+   <g id="c6patch_8">
+    <path d="M 200.043125 218.896307 
+L 349.493135 218.896307 
+L 349.493135 200.432008 
+L 200.043125 200.432008 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c6patch_9">
+    <path d="M 229.933127 251.86827 
+L 319.603133 251.86827 
+L 319.603133 233.403971 
+L 229.933127 233.403971 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #a8a29e"/>
+   </g>
+   <g id="c6patch_10">
+    <path d="M 319.603133 284.840233 
+L 498.943144 284.840233 
+L 498.943144 266.375934 
+L 319.603133 266.375934 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #ffc900"/>
+   </g>
+   <g id="c6patch_11">
+    <path d="M 200.043125 317.812195 
+L 498.943144 317.812195 
+L 498.943144 299.347896 
+L 200.043125 299.347896 
+z
+" clip-path="url(#c6p0587acf81c)" style="fill: #78716c"/>
+   </g>
+   <g id="c6matplotlib.axis_1">
+    <g id="c6xtick_1">
+     <g id="c6line2d_7"/>
+     <g id="c6text_1">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="229.933127" y="15.224355" transform="rotate(-0 229.933127 15.224355)">2027</text>
+     </g>
+    </g>
+    <g id="c6xtick_2">
+     <g id="c6line2d_8"/>
+     <g id="c6text_2">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="289.713131" y="15.224355" transform="rotate(-0 289.713131 15.224355)">2028</text>
+     </g>
+    </g>
+    <g id="c6xtick_3">
+     <g id="c6line2d_9"/>
+     <g id="c6text_3">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="349.493135" y="15.224355" transform="rotate(-0 349.493135 15.224355)">2029</text>
+     </g>
+    </g>
+    <g id="c6xtick_4">
+     <g id="c6line2d_10"/>
+     <g id="c6text_4">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="409.273139" y="15.224355" transform="rotate(-0 409.273139 15.224355)">2030</text>
+     </g>
+    </g>
+    <g id="c6xtick_5">
+     <g id="c6line2d_11"/>
+     <g id="c6text_5">
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="469.053142" y="15.224355" transform="rotate(-0 469.053142 15.224355)">2031</text>
+     </g>
+    </g>
+   </g>
+   <g id="c6matplotlib.axis_2">
+    <g id="c6ytick_1">
+     <g id="c6line2d_12"/>
+     <g id="c6text_6">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(32.527813 42.949242)">Complete Sunrise, Baltica 2,</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(136.568438 57.098168)">Hornsea 3</text>
+     </g>
+    </g>
+    <g id="c6ytick_2">
+     <g id="c6line2d_13"/>
+     <g id="c6text_7">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(53.715781 75.921205)">Close Taiwan stake sale;</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(80.180937 90.070131)">publish plan to 2032</text>
+     </g>
+    </g>
+    <g id="c6ytick_3">
+     <g id="c6line2d_14"/>
+     <g id="c6text_8">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(82.614375 108.893041)">Availability and cost</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(130.082656 123.04222)">programme</text>
+     </g>
+    </g>
+    <g id="c6ytick_4">
+     <g id="c6line2d_15"/>
+     <g id="c6text_9">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(26.742812 141.86513)">Life-extension cases for older</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(78.767188 156.014056)">UK and Danish sites</text>
+     </g>
+    </g>
+    <g id="c6ytick_5">
+     <g id="c6line2d_16"/>
+     <g id="c6text_10">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(5.76 174.836966)">US onshore and storage, capped</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(88.872656 188.986146)">and part-partnered</text>
+     </g>
+    </g>
+    <g id="c6ytick_6">
+     <g id="c6line2d_17"/>
+     <g id="c6text_11">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(24.104219 207.808928)">Bid gates live; AR9, Germany,</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(98.992344 221.958108)">Netherlands bids</text>
+     </g>
+    </g>
+    <g id="c6ytick_7">
+     <g id="c6line2d_18"/>
+     <g id="c6text_12">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(68.649531 240.781018)">Baltica 3 decision with</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(155.3575 254.929944)">partner</text>
+     </g>
+    </g>
+    <g id="c6ytick_8">
+     <g id="c6line2d_19"/>
+     <g id="c6text_13">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(25.538281 273.752981)">First new offshore build under</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(143.062344 287.901906)">the gates</text>
+     </g>
+    </g>
+    <g id="c6ytick_9">
+     <g id="c6line2d_20"/>
+     <g id="c6text_14">
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(26.746875 306.724816)">Progressive dividend; surplus</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #191919" transform="translate(88.165781 320.873996)">test each February</text>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c6p0587acf81c">
+   <rect x="200.043125" y="21.460195" width="298.900019" height="310.464"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption><b>Figure 6.</b> Five-year roadmap <span class="tag">R</span>.</figcaption></figure>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>Milestone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1 2027</td>
+<td>Bid gates approved; AR8 and annual report read across</td>
+</tr>
+<tr>
+<td>H1 2028</td>
+<td>Hornsea 3 complete: programme ends; leverage re-tested</td>
+</tr>
+<tr>
+<td>H2 2028</td>
+<td>At most one new offshore FID, partner signed</td>
+</tr>
+<tr>
+<td>H1 2030</td>
+<td>US onshore: keep, grow or sell review</td>
+</tr>
+<tr>
+<td>H2 2031</td>
+<td>First post-gate project nearing power</td>
+</tr>
+</tbody>
+</table></div>
+<h3>7.3 How to measure it</h3>
+<p>Targets are illustrative <span class="tag">S</span> unless marked as company targets.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Today</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adjusted ROCE</td>
+<td>7.4% (Sep 2026)</td>
+<td>≥11% in 2027; &gt;13% 2028-30 (company targets)</td>
+</tr>
+<tr>
+<td>Credit ratio</td>
+<td>37.3% (Sep 2026)</td>
+<td>Never below 30%; plan at 35%</td>
+</tr>
+<tr>
+<td>Stressed spread at FID</td>
+<td>Not published</td>
+<td>≥150bp on every FID</td>
+</tr>
+<tr>
+<td>Partnered before FID</td>
+<td>Hornsea 3: half sold after FID</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Inflation-indexed revenue</td>
+<td>50%</td>
+<td>≥55%</td>
+</tr>
+<tr>
+<td>Offshore availability</td>
+<td>90% (9M 2026)</td>
+<td>≥94% on mature sites</td>
+</tr>
+<tr>
+<td>EBITDA bridge</td>
+<td>None reported</td>
+<td>DKK 3bn a year by 2030</td>
+</tr>
+</tbody>
+</table></div>
+<h3>7.4 What could go wrong</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Score</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auctions slip or are redesigned</td>
+<td>16</td>
+<td>Bridge earnings; no hiring ahead of awards</td>
+</tr>
+<tr>
+<td>Rates rise again</td>
+<td>15</td>
+<td>Indexed contracts; swaps before FID</td>
+</tr>
+<tr>
+<td>Sunrise Wind cost, delay or tax-credit loss</td>
+<td>12</td>
+<td>Finish; monetise credits early</td>
+</tr>
+<tr>
+<td>Partners do not come at a fair price</td>
+<td>12</td>
+<td>Do not take FID; smaller share</td>
+</tr>
+<tr>
+<td>Discipline slips after one win or loss</td>
+<td>12</td>
+<td>Board-only waivers, published</td>
+</tr>
+<tr>
+<td>Too little growth: value shrinks</td>
+<td>12</td>
+<td>Surplus test: return cash</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Score is likelihood × impact, each out of 5 <span class="tag">A</span>.</em></p>
+<p><strong>The risk I would watch most is discipline.</strong> After losing several auctions, the pressure to lower the bar will be strong. The gates exist for that day.</p>
+<p><strong>First 90 days <span class="tag">R</span>:</strong> approve the gates, name an owner for each KPI, publish a plan to 2032, and start partner talks on Baltica 3.</p>
+<h2 class="newpage">Limitations and sources</h2>
+<p><strong>Limits.</strong> This is an outside view; Ørsted may already be doing some of this. Project returns, hurdle rates and partner terms are private. UK cost data may not fit other markets. The IEA report and Iberdrola's own documents could not be opened, so press summaries are used or the point is left out. The Taiwan auction result, German law, UK AR8 and Ørsted's 2026 annual report were all pending at the cut-off.</p>
+<div class="refs">
+<ol>
+<li><a target="_blank" rel="noopener" href="https://via.ritzau.dk/ir-files/13560592/15270849/33575/Interim%20financial%20report%20Q3%202026%20Final.pdf">Interim report, first nine months 2026</a>, Ørsted, 2026-11-05</li>
+<li><a target="_blank" rel="noopener" href="https://cdn.orsted.com/-/media/q32026/q3-2026---earnings-call-transcript.pdf?rev=5d2a4909a1bd41d2a87ea938bb950b1e&amp;hash=64D487D1DB9EA86E4C4198465527648F">Q3 2026 earnings call transcript</a>, Ørsted, 2026-11-05</li>
+<li><a target="_blank" rel="noopener" href="https://via.ritzau.dk/ir-files/13560592/15087992/25461/Q2%202026%20-%20Orsted%20-%20IR%20presentation.pdf">Q2 2026 investor presentation</a>, Ørsted, 2026-08-13</li>
+<li><a target="_blank" rel="noopener" href="https://cdn.orsted.com/-/media/annual-2025/annual-report-2025.pdf">Annual report 2025</a>, Ørsted, 2026-02-06</li>
+<li><a target="_blank" rel="noopener" href="https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-presentation-q1-q3-2026.pdf">Nine-month 2026 results presentation</a>, RWE, 2026-11-11</li>
+<li><a target="_blank" rel="noopener" href="https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/rwe-interim-statement-q1-q3-2026.pdf">Interim statement, first three quarters 2026</a>, RWE, 2026-11-11</li>
+<li><a target="_blank" rel="noopener" href="https://www.rwe.com/en/press/rwe-ag/2026-03-12-rwe-delivers-strong-financial-performance/">Full-year 2025 results and plan to 2031</a>, RWE, 2026-03-12</li>
+<li><a target="_blank" rel="noopener" href="https://www.sse.com/media/jufdibx4/hy26-27-interim-results-statement.pdf">Interim results, six months to 30 September 2026</a>, SSE, 2026-11-18</li>
+<li><a target="_blank" rel="noopener" href="https://uk.investing.com/news/stock-market-news/iberdrola-9m-2026-slides-networks-drive-growth-guidance-raised-93CH-4921797">Iberdrola 9M 2026 slides: networks drive growth (press summary)</a>, Investing.com, 2026-10-21</li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results/contracts-for-difference-allocation-round-7-results-accessible-webpage">Contracts for Difference Allocation Round 7 results</a>, UK DESNZ, 2026-01-14</li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.uk/government/publications/electricity-generation-costs-2025">Electricity generation costs 2025, Annex A</a>, UK DESNZ, 2026-01-14 (updated)</li>
+<li><a target="_blank" rel="noopener" href="https://www.en.kefm.dk/news/news-archive/2026/aug/vattenfall-vindkraft-as-to-build-off-shore-wind-farms-in-the-north-sea-and-kattegat">Vattenfall Vindkraft to build offshore wind farms</a>, Danish climate ministry, 2026-08-04</li>
+<li><a target="_blank" rel="noopener" href="https://windeurope.org/news/successful-danish-offshore-wind-tender-proves-that-cfds-deliver-competitive-bids/">Danish tender shows CfDs deliver</a>, WindEurope, 2026-08-05</li>
+<li><a target="_blank" rel="noopener" href="https://www.renewable-energy-industry.com/countries/article-7600-denmark-awards-first-offshore-wind-contracts-after-failed-tender-round-vattenfall-wins-both-projects">Denmark awards first contracts after failed round</a>, Renewable Energy Industry, 2026-08</li>
+<li><a target="_blank" rel="noopener" href="https://www.energyvoice.com/renewables-energy-transition/606467/shanks-ar9-pause/">Shanks plans for AR9 'pause'</a>, Energy Voice, 2026-11-04</li>
+<li><a target="_blank" rel="noopener" href="https://balticwind.eu/germanys-windseeg-amendment-explained-what-changes-for-offshore-auctions/">Germany's WindSeeG amendment explained</a>, Baltic Wind, 2026-09-29</li>
+<li><a target="_blank" rel="noopener" href="https://windeurope.org/data/products/wind-energy-in-europe-2025-statistics-and-the-outlook-for-2026-2030/">Wind energy in Europe: 2025 statistics and outlook</a>, WindEurope, 2026-02-26</li>
+<li><a target="_blank" rel="noopener" href="https://www.iea.org/reports/renewables-2026/renewable-electricity">Renewables 2026 (extracts seen in search results only)</a>, IEA, 2026</li>
+<li><a target="_blank" rel="noopener" href="https://newprojectmedia.com/ma-orsted-cancels-sales-process-for-us-onshore-platform/">Ørsted cancels sales process for US onshore platform</a>, New Project Media, 2026-10-14</li>
+<li><a target="_blank" rel="noopener" href="https://www.rivieramm.com/news-content-hub/orsted-and-cip-confirmed-to-have-bid-in-taiwans-latest-offshore-wind-auction-90156">Ørsted and CIP bid in Taiwan's latest auction</a>, Riviera, 2026-10-02</li>
+<li><a target="_blank" rel="noopener" href="https://www.carbonbrief.org/qa-what-uks-record-auction-for-offshore-wind-means-for-bills-and-clean-power-by-2030">What UK's record offshore wind auction means</a>, Carbon Brief, 2026-01-15</li>
+</ol>
+</div></main></body></html>

@@ -1,0 +1,78 @@
+/* Text sizes match the executive deck: title 28, sub-heading 16, body 14, tables 13, caption 11, footer 10. Arial only. */
+/* Report typesetting for headless Chrome (A4). Palette follows the portfolio:
+   ink #08090b, paper white, accent #ffc900 on dark, #b45309 (deep amber) on white. */
+@page {
+  size: A4;
+  margin: 16mm 14mm 17mm 14mm;
+  @bottom-left { content: "Ørsted: Energy Transition and Corporate Strategy"; font: 10pt Arial, sans-serif; color: #8a8a8a; }
+  @bottom-right { content: counter(page); font: 10pt Arial, sans-serif; color: #8a8a8a; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 14pt; line-height: 1.45; color: #191919; }
+body { margin: 0; }
+
+/* cover */
+.cover { height: 297mm; background: #08090b; color: #f5f3ef; padding: 46mm 15mm 20mm; display: flex; flex-direction: column; page-break-after: always; }
+.cover .kicker { font: 700 11pt Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #ffc900; }
+.cover h1 { font: 700 44pt/1.1 Arial, sans-serif; margin: 10mm 0 5mm; max-width: 180mm; letter-spacing: -.01em; }
+.cover .sub { font-size: 20pt; color: #c9c6bf; margin: 0; max-width: 180mm; }
+.cover .meta { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 12mm; font-size: 13pt; color: #e8e5de; }
+.cover .meta span { display: block; font: 700 11pt Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8f8b83; margin-bottom: 1mm; }
+
+/* contents */
+.toc { page-break-after: always; }
+.toc ol { padding-left: 0; list-style: none; counter-reset: t; columns: 1; }
+.toc li { padding: 2.2mm 0; border-bottom: 1px solid #ececec; font-size: 14pt; }
+
+/* headings */
+h2 { font: 700 28pt/1.15 Arial, sans-serif; margin: 11mm 0 5mm; page-break-after: avoid; letter-spacing: -.005em; }
+h2.newpage { page-break-before: always; margin-top: 0; }
+h2.nonum { page-break-before: auto; }
+main > h2:first-child { page-break-before: auto; margin-top: 0; }
+p:has(+ ul), p:has(+ ol), p:has(+ .tw) { page-break-after: avoid; }
+h3 { font: 700 16pt/1.3 Arial, sans-serif; margin: 6mm 0 2mm; color: #08090b; page-break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.2mm; }
+strong { font-weight: 700; }
+blockquote { margin: 4mm 0; padding: 4mm 5mm; background: #fdf6e3; border-radius: 3px; font-size: 14pt; page-break-inside: avoid; }
+blockquote p { margin: 0; }
+code { font: 13pt Arial, sans-serif; background: #f3f3f3; padding: 0 1mm; border-radius: 2px; }
+a { color: #92400e; text-decoration: none; }
+em { color: #555; }
+
+/* evidence tags */
+.tag { display: inline-block; font: 700 10pt/1 Arial, sans-serif; color: #6b5d48; background: #f1ece2; border-radius: 2px; padding: .8mm .9mm .6mm; vertical-align: .5pt; letter-spacing: .02em; }
+
+/* tables */
+.tw { margin: 2mm 0 4mm; }
+table { width: 100%; border-collapse: collapse; font-size: 13pt; line-height: 1.3; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: #08090b; border-bottom: 1.2px solid #08090b; padding: 1.6mm 1.5mm 1.4mm; vertical-align: bottom; }
+td { border-bottom: 1px solid #e7e7e7; padding: 1.5mm 1.5mm; vertical-align: top; }
+td:first-child, th:first-child { padding-left: 0; }
+
+/* figures */
+figure.chart { margin: 3mm 0 5mm; page-break-inside: avoid; }
+figure.chart svg { max-width: 100%; height: auto; display: block; }
+figcaption { font-size: 11pt; color: #666; margin-top: 1.5mm; }
+figcaption b { color: #191919; }
+
+/* on screen (the web version), show the report as a centred column of pages */
+@media screen {
+  html { background: #e9e8e4; }
+  body { max-width: 210mm; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.08); }
+  .cover { height: auto; min-height: 260mm; }
+  .toc, main { padding: 16mm 14mm; }
+  .toc { padding-bottom: 0; }
+  h2.newpage { margin-top: 14mm; }
+}
+.refs { font-size: 11pt; line-height: 1.35; } .refs li { margin-bottom: .6mm; }
+.cover h1 { font-size: 40pt; }
+h2 { margin: 9mm 0 4mm; }
+.toc { page-break-after: auto; }
+@media screen and (max-width: 700px) { html { font-size: 12pt; } .cover { padding: 24mm 8mm 12mm; min-height: 0; } .cover h1 { font-size: 28pt; } .toc, main { padding: 8mm 6mm; } .tw, figure.chart { overflow-x: auto; } .tw table { min-width: 560px; } }
+.tw { page-break-inside: avoid; } .refs ol { padding-left: 9mm; } td:empty { min-width: 4mm; } figure.chart + .tw { margin-top: 4mm; }
