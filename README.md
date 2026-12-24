@@ -1,6 +1,6 @@
-![Ørsted: Energy Transition and Corporate Strategy: Where, how and at what return to invest from 2027](docs/assets/banner.svg)
+![Ørsted Energy Transition Analysis: Where, how and at what return to invest from 2027](docs/assets/banner.svg)
 
-# Ørsted: Energy Transition and Corporate Strategy
+# Ørsted Energy Transition Analysis
 
 **Where, how and at what return to invest from 2027**
 

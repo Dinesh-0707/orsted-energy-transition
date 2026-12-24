@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t">
-  <title id="t">Ørsted: Energy Transition and Corporate Strategy. Where, how and at what return to invest from 2027</title>
+  <title id="t">Ørsted Energy Transition Analysis. Where, how and at what return to invest from 2027</title>
   <rect width="1200" height="320" rx="16" fill="#0D1B2E"/>
   <g stroke="#22D3EE" fill="none" stroke-width="1.5" opacity="0.2"><path d="M930 0 L1000 70 L1110 70 L1200 160"/><path d="M1020 0 L1070 50 L1200 50"/><path d="M0 248 L80 248 L152 320"/></g>
   <g fill="#22D3EE" opacity="0.5"><circle cx="1000" cy="70" r="4"/><circle cx="1110" cy="70" r="4"/><circle cx="1070" cy="50" r="4"/><circle cx="80" cy="248" r="4"/></g>
   <g opacity="0.4" transform="translate(1185 308) scale(0.68) translate(-1185 -308)"><path d="M1000 280 L1030 258 L1058 270 L1090 232 L1120 248 L1150 222 L1180 236" fill="none" stroke="#22D3EE" stroke-width="3"/></g>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
     <text x="600" y="62" font-size="21" font-weight="600" letter-spacing="3" fill="#22D3EE">INDEPENDENT STRATEGY CASE STUDY</text>
-    <text x="600" y="128" font-size="50" font-weight="700" fill="#F8FAFC">Ørsted: Energy Transition</text><text x="600" y="188" font-size="50" font-weight="700" fill="#F8FAFC">and Corporate Strategy</text>
+    <text x="600" y="128" font-size="50" font-weight="700" fill="#F8FAFC">Ørsted Energy</text><text x="600" y="188" font-size="50" font-weight="700" fill="#F8FAFC">Transition Analysis</text>
     <rect x="552" y="216" width="96" height="4" rx="2" fill="#22D3EE"/>
     <text x="600" y="264" font-size="27" fill="#A5E8F5">Where, how and at what return to invest from 2027</text>
   </g>
